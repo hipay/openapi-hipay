@@ -1329,7 +1329,7 @@ components:
           x-sort: 276
         order_category_code:
           description: "**This parameter is specific to the 3x and 4x Carte Bancaire payment products.**\n\n    The order category code.\n\n    Please refer to the following list:\n\n    | Code | Description |\n    | ---- | ----------- |\n    | 5499 | Alimentation & gastronomie |\n    | 5571 | Auto & moto |\n    | 7929 | Culture & divertissements |\n    | 5261 | Maison & jardin |\n    | 5200 | Electroménager |\n    | 7278 | Enchères et achats groupés |\n    | 5193 | Fleurs & cadeaux |\n    | 5734 | Informatique & logiciels |\n    | 7298 | Santé & beauté |\n    | 0 | Services aux particuliers |\n    | 7361 | Services aux professionnels |\n    | 5941 | Sport |\n    | 5651 | Vêtements & accessoires |\n    | 4722 | Voyage & tourisme |\n    | 5946 | Hifi, photo & vidéos |\n    | 4812 | Téléphonie & communication |"
-          type: integer
+          type: string
           enum:
             - '5499'
             - '5571'
@@ -1390,13 +1390,12 @@ components:
           x-sort: 162
         one_click:
           description: "**This parameter indicates if the payment should be a one click payment.**`\n\n     * `1`: Initiate a one-click payment use case"
-          type: boolean
+          type: string
           enum:
             - '0'
             - '1'
+          default: '0'
           example: '0'
-          additionalProperties:
-            default: '0'
           x-sort: 195
         provider_data:
           required:
